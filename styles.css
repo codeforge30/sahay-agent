@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1220;color:#eef2ff}
+header{display:flex;gap:12px;align-items:center;padding:16px 20px;background:#111a30;position:sticky;top:0;z-index:2}
+.logo{font-size:34px}header h1{margin:0;font-size:22px}header p{margin:2px 0 0;color:#a5b4fc;font-size:13px}
+#langBtn{margin-left:auto;background:#f59e0b;border:0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
+main{max-width:900px;margin:auto;padding:20px}.hero h2{font-size:30px;line-height:1.2;margin:8px 0}
+.hero p{color:#a5b4fc}.agents{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
+.agent{background:#16213d;border:1px solid #26355c;border-radius:14px;padding:14px}.agent b{display:block;margin:6px 0 3px}
+.agent span{color:#a5b4fc;font-size:13px}.agent .ic{font-size:26px}
+.card{background:#111a30;border:1px solid #26355c;border-radius:16px;padding:16px;margin:16px 0}
+#log{min-height:90px}.msg{padding:10px 13px;border-radius:12px;margin:8px 0;max-width:88%;line-height:1.45}
+.me{background:#2563eb;margin-left:auto}.bot{background:#1e2a4a}
+.samples{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.samples button,.ghost{background:#1e2a4a;color:#eef2ff;border:1px solid #33477a;border-radius:999px;padding:8px 13px;cursor:pointer}
+form{display:flex;gap:8px}input{flex:1;padding:13px;border-radius:12px;border:1px solid #33477a;background:#0b1220;color:#fff;font-size:16px}
+#send{background:#22c55e;border:0;border-radius:12px;padding:0 22px;font-weight:700;cursor:pointer}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row h3{margin:0}.row span{margin-left:auto;color:#a5b4fc}
+.bar{height:10px;background:#1e2a4a;border-radius:99px;overflow:hidden;margin:12px 0}#barFill{height:100%;width:0;background:#22c55e;transition:.3s}
+ul{list-style:none;padding:0}li{padding:10px;border-bottom:1px solid #26355c;display:flex;gap:10px;align-items:flex-start}
+li.done label{text-decoration:line-through;color:#94a3b8}li input{width:20px;height:20px;flex:none}
+footer{text-align:center;color:#64748b;padding:24px;font-size:13px}
+@media(max-width:560px){.hero h2{font-size:24px}main{padding:14px}}

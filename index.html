@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahay Agent — AI agents that act for your family</title>
+<meta name="description" content="Bilingual offline AI agent team: flood readiness, study, budget, health and planning.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head><body>
+<header><div class="logo">🤝</div><div><h1 id="t-title">Sahay Agent</h1><p id="t-sub">AI agents that don't just answer — they act.</p></div>
+<button id="langBtn" aria-label="Language">বাংলা</button></header>
+<main>
+<section class="hero"><h2 id="t-hero">Tell it your problem. The right agent builds your plan.</h2>
+<p id="t-heroSub">Works offline • English + বাংলা • No account • Your data stays on your phone</p>
+<div id="agents" class="agents"></div></section>
+<section class="chat card"><div id="log" aria-live="polite"></div>
+<div id="samples" class="samples"></div>
+<form id="form"><input id="input" autocomplete="off" placeholder="e.g. Flood water is rising, we are 5 people">
+<button id="send">Send</button></form></section>
+<section class="card"><div class="row"><h3 id="t-board">Action board</h3><span id="progress"></span></div>
+<div class="bar"><div id="barFill"></div></div><ul id="tasks"></ul>
+<div class="row"><button id="exportBtn" class="ghost">Export plan</button>
+<button id="speakBtn" class="ghost">🔊 Read aloud</button>
+<button id="clearBtn" class="ghost">Clear</button></div></section>
+<footer id="t-foot">Built solo by a student in Bangladesh for MACHINE AGE 2027.</footer>
+</main>
+<script src="agent.js"></script><script src="app.js"></script>
+</body></html>
